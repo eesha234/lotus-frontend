@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BLUsgERj.js";import{t}from"./admin-shell-BWMpOvTV.js";import{t as n}from"./product-form-CmdtR05j.js";var r=e();function i(){return(0,r.jsxs)(`div`,{children:[(0,r.jsx)(t,{title:`New product`,description:`Create a new product listing.`}),(0,r.jsx)(n,{})]})}export{i as component};

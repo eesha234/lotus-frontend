@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BLUsgERj.js";import{t}from"./admin-shell-BWMpOvTV.js";import{t as n}from"./blog-form-CtbBZgcg.js";var r=e();function i(){return(0,r.jsxs)(`div`,{children:[(0,r.jsx)(t,{title:`New post`,description:`Write a new blog post.`}),(0,r.jsx)(n,{})]})}export{i as component};

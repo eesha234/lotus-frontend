@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BLUsgERj.js";import{t}from"./admin-shell-BWMpOvTV.js";import{t as n}from"./index-B6D4BFPi.js";import{t as r}from"./blog-form-CtbBZgcg.js";var i=e();function a(){let e=n.useLoaderData();return(0,i.jsxs)(`div`,{children:[(0,i.jsx)(t,{title:`Edit ${e.title}`,description:`Update this blog post.`}),(0,i.jsx)(r,{initial:e})]})}export{a as component};

@@ -1,0 +1,35 @@
+import { i as createServerFn } from "./esm-Dova13aH.js";
+import { a as createSsrRpc } from "./auth-C5dgAugC.js";
+//#region src/fns/cms.ts
+var getPublishedProducts = createServerFn({ method: "GET" }).handler(createSsrRpc("d11d7022808957a900f68816d09c200189107c969ab27834bff6955220b560da"));
+var getPublishedProductBySlug = createServerFn({ method: "GET" }).validator((slug) => slug).handler(createSsrRpc("a689e0f4a68ea5d109c9d85c574b13b1bd2a4a6c7b1107e5076e657558896755"));
+var getPublishedServices = createServerFn({ method: "GET" }).handler(createSsrRpc("c1928c023af92d28ff50b920729fb45c4924322f4976e55cba015481c142d1a6"));
+var getPublishedServiceBySlug = createServerFn({ method: "GET" }).validator((slug) => slug).handler(createSsrRpc("06fdc57d4a7f7ac2197e711583709859ae622e33b9d710d7dcb388f3d2949dd4"));
+var getPublishedBlogs = createServerFn({ method: "GET" }).handler(createSsrRpc("5d6810bd0a98b7611f4480306d6691555f1a2db7d6a988f3eb1ee10f6198ce16"));
+var getPublishedBlogBySlug = createServerFn({ method: "GET" }).validator((slug) => slug).handler(createSsrRpc("e9e3093d2a033376ad886e3b0e05cb6c0f48a96cf55827ae7d84740dd53e29db"));
+var getPublishedJobs = createServerFn({ method: "GET" }).handler(createSsrRpc("a1b81e10f9d614497df21853a8cf6ef79595b00dd0fea30be801e7f2ae666f1d"));
+var getPublishedJobBySlug = createServerFn({ method: "GET" }).validator((slug) => slug).handler(createSsrRpc("f414f60d6d96f94cc3f62f63a724db98766029dc7211186d1e3869b0e9675bf1"));
+var submitApplication = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("54068a9788b8ac721494fe5386950977829c74a1b80ef38f3b4bd0127410c19d"));
+var submitContactEnquiry = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("a4b95d8e409dd41a8380ebd8bf14f1255cacbdfec50106bc899f75c1dc8df5d3"));
+var adminListProducts = createServerFn({ method: "GET" }).handler(createSsrRpc("21b909c59e4fc2a32340a27004c0677abfbb65d0ee4236ffc99d4cfb8c0909e8"));
+var adminGetProduct = createServerFn({ method: "GET" }).validator((id) => id).handler(createSsrRpc("f35f842ff64480cbac1093d0b04911210e182b214ef8ea0f7fe8a6495885e276"));
+var adminSaveProduct = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("a9a30066a464664dbf125966e56a5d80a6c7848314e825228a9ae8480d01574b"));
+var adminDeleteProduct = createServerFn({ method: "POST" }).validator((id) => id).handler(createSsrRpc("6aa9e19b8e00dc57e69bfc056f11dcde568a5b884f8a280ccd8ffe06d1b13e91"));
+var adminListServices = createServerFn({ method: "GET" }).handler(createSsrRpc("0eae3fc1f1717c6842685ec970a31e94fe6b8d3f41bf5f784c37babbecde84c0"));
+var adminGetService = createServerFn({ method: "GET" }).validator((id) => id).handler(createSsrRpc("7f8f1f649a50335d99df5e8f0f94cbe415bf2912c14c7775a4fe61db10d65115"));
+var adminSaveService = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("7ea9bf4b5e4588203b3a6ae1e155fb2aa8f56e9694ddff9227f80f397324b457"));
+var adminDeleteService = createServerFn({ method: "POST" }).validator((id) => id).handler(createSsrRpc("10f779b2f2292b74f441ed81caf7e44845afbd179af7983e85fc48837b790622"));
+var adminListBlogs = createServerFn({ method: "GET" }).handler(createSsrRpc("99a9bf0c2049bf0463739d80f8274df6eba83de29e3ab87f1a94964e45da3ada"));
+var adminGetBlog = createServerFn({ method: "GET" }).validator((id) => id).handler(createSsrRpc("27f67a09044cecb460d0a883619e098fceb6f285320b77cdd675620aa49b2d43"));
+var adminSaveBlog = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("ffde6ffe9b18e230491deaf820b59d55d18e7f9b1f6704d97f1b356a3ae91024"));
+var adminDeleteBlog = createServerFn({ method: "POST" }).validator((id) => id).handler(createSsrRpc("e506c86255198b1f91f5562e298b2d18728f8728d8743354af52f3bad81dde14"));
+var adminListJobs = createServerFn({ method: "GET" }).handler(createSsrRpc("40cf4f165bc4d5aba21d3eee70d9fb2e76cba88fdcc3b0628f33ca0615ae5127"));
+var adminGetJob = createServerFn({ method: "GET" }).validator((id) => id).handler(createSsrRpc("1dd21a36cc81c557b8412072342b43e04d3d4ed9b7316af55b392206e0ff8157"));
+var adminSaveJob = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("d139adfe0fa244bb177e0a380604baff0030be5834f2851e1359087f89ca7b6c"));
+var adminDeleteJob = createServerFn({ method: "POST" }).validator((id) => id).handler(createSsrRpc("5598f0bbe88fe13b1c8a9ac783b82858500f36b331cf4dac4262762f54c53cbf"));
+var adminListCandidates = createServerFn({ method: "GET" }).handler(createSsrRpc("e2322d5ad396454c629f14c2ce89680437197919a4a5a0db997291ed16b02ed5"));
+var adminSetCandidateStatus = createServerFn({ method: "POST" }).validator((data) => data).handler(createSsrRpc("c2127585ad98cf0de7b06f6fc0c7d83d88aa9f8601ae59c7e0d97fd0ecf983bc"));
+var adminListEnquiries = createServerFn({ method: "GET" }).handler(createSsrRpc("2352715c22d4415d30ec67cb5968e48c7d1ad1a9d6069d238ed7300618061434"));
+var adminDashboardStats = createServerFn({ method: "GET" }).handler(createSsrRpc("2c828cbb2a631d7e475b04b43b21ae6851accdc67f2d850331aa0bc5ef36b1ea"));
+//#endregion
+export { submitContactEnquiry as A, getPublishedJobBySlug as C, getPublishedServiceBySlug as D, getPublishedProducts as E, getPublishedServices as O, getPublishedBlogs as S, getPublishedProductBySlug as T, adminSaveJob as _, adminDeleteService as a, adminSetCandidateStatus as b, adminGetProduct as c, adminListCandidates as d, adminListEnquiries as f, adminSaveBlog as g, adminListServices as h, adminDeleteProduct as i, submitApplication as k, adminGetService as l, adminListProducts as m, adminDeleteBlog as n, adminGetBlog as o, adminListJobs as p, adminDeleteJob as r, adminGetJob as s, adminDashboardStats as t, adminListBlogs as u, adminSaveProduct as v, getPublishedJobs as w, getPublishedBlogBySlug as x, adminSaveService as y };

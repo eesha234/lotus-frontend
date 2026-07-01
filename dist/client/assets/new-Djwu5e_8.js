@@ -1,0 +1,1 @@
+import{r as e}from"./useRouter-BLUsgERj.js";import{t}from"./admin-shell-BWMpOvTV.js";import{t as n}from"./job-form-DIPR1M1H.js";var r=e();function i(){return(0,r.jsxs)(`div`,{children:[(0,r.jsx)(t,{title:`New job listing`,description:`Create a new open role.`}),(0,r.jsx)(n,{})]})}export{i as component};
